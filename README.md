@@ -6,7 +6,6 @@
 <p align="center"><strong>Urutan izin usaha, jelas langkah demi langkah.</strong></p>
 <p align="center">
   <img alt="Status" src="https://img.shields.io/badge/status-planned%20wave%203-1E3A8A">
-  <img alt="Founder" src="https://img.shields.io/badge/founder-Abdulloh%20Hafidz-111827">
 </p>
 
 ## Status
@@ -76,10 +75,7 @@ Prinsip: rahasia hanya lewat environment variables (lihat `.env.example`, tanpa 
 | Tipografi | Headline: Plus Jakarta Sans tebal. Body: Inter. Angka biaya dan langkah memakai tabular nums. |
 | Voice/tone | Tenang, presisi, tanpa menakut-nakuti. Setiap klaim regulasi wajib bersumber resmi dan bertanggal. |
 
-## Founder
-
-Dibangun oleh **Abdulloh Hafidz** (Hafidz Dev) — full-stack developer & SEO dari Indonesia.
-Portfolio: [abdullohhafidz.web.id](https://abdullohhafidz.web.id)
+## Prinsip
 
 Produk ini bagian dari portofolio 10 produk yang dibangun bertahap dengan prinsip:
 produk benar-benar dipakai user nyata dulu, baru fitur dan credit menyusul.
